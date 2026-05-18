@@ -1,0 +1,537 @@
+<!doctype html>
+
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>CREATIVE.PRO | Design that moves the needle</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary": "#ffffff",
+              "surface-tint": "#0056d1",
+              "on-surface": "#181c1f",
+              "primary-fixed-dim": "#b2c5ff",
+              "surface-container-low": "#f1f4f8",
+              "inverse-on-surface": "#eef1f5",
+              "inverse-primary": "#b2c5ff",
+              "primary-container": "#116dff",
+              "on-secondary-fixed-variant": "#404561",
+              "surface-container-high": "#e5e8ec",
+              "secondary-fixed": "#dee1ff",
+              "on-tertiary-fixed-variant": "#00458f",
+              "surface-dim": "#d7dade",
+              "secondary-container": "#d7dbfd",
+              "tertiary-fixed": "#d7e3ff",
+              surface: "#f7fafe",
+              "on-secondary": "#ffffff",
+              error: "#ba1a1a",
+              "tertiary-fixed-dim": "#abc7ff",
+              "on-background": "#181c1f",
+              "tertiary-container": "#2d75d9",
+              "outline-variant": "#c2c6d8",
+              "surface-variant": "#e0e3e7",
+              "secondary-fixed-dim": "#c0c5e6",
+              "on-primary-fixed-variant": "#0040a0",
+              "inverse-surface": "#2d3134",
+              tertiary: "#005cba",
+              "on-tertiary-container": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-error-container": "#93000a",
+              "on-error": "#ffffff",
+              outline: "#727787",
+              background: "#f7fafe",
+              secondary: "#585d7a",
+              "surface-container-highest": "#e0e3e7",
+              "on-secondary-container": "#5a5f7c",
+              "on-surface-variant": "#424655",
+              "on-tertiary": "#ffffff",
+              "surface-bright": "#f7fafe",
+              "on-tertiary-fixed": "#001b3f",
+              "on-primary-container": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed": "#001847",
+              primary: "#0056d0",
+              "surface-container": "#ebeef2",
+              "primary-fixed": "#dae2ff",
+              "on-secondary-fixed": "#151a33",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              base: "8px",
+              sm: "12px",
+              "container-max": "1200px",
+              md: "24px",
+              xs: "4px",
+              gutter: "24px",
+              lg: "48px",
+              xl: "80px",
+            },
+            fontFamily: {
+              "body-sm": ["Hanken Grotesk"],
+              "headline-lg": ["Hanken Grotesk"],
+              "headline-xl": ["Hanken Grotesk"],
+              "headline-md": ["Hanken Grotesk"],
+              "headline-xl-mobile": ["Hanken Grotesk"],
+              "body-lg": ["Hanken Grotesk"],
+              "label-caps": ["Hanken Grotesk"],
+            },
+            fontSize: {
+              "body-sm": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+              "headline-lg": [
+                "28px",
+                {
+                  lineHeight: "36px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "400",
+                },
+              ],
+              "headline-xl": [
+                "36px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "800",
+                },
+              ],
+              "headline-md": [
+                "16px",
+                {
+                  lineHeight: "24px",
+                  letterSpacing: "0.01em",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-xl-mobile": [
+                "30px",
+                { lineHeight: "40px", fontWeight: "800" },
+              ],
+              "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "label-caps": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.05em",
+                  fontWeight: "700",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        background-color: #f7fafe;
+        color: #181c1f;
+      }
+      .btn-primary-shadow {
+        box-shadow: 0 4px 12px rgba(17, 109, 255, 0.16);
+      }
+      .card-shadow {
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+      }
+      .card-shadow-hover:hover {
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      }
+    </style>
+  </head>
+  <body class="antialiased font-body-lg text-body-lg">
+    <!-- TopNavBar -->
+    <header
+      class="bg-surface/80 dark:bg-surface/80 backdrop-blur-md docked full-width top-0 sticky border-b border-outline-variant/30 z-50 shadow-sm transition-all duration-300 ease-in-out"
+    >
+      <div
+        class="flex justify-between items-center w-full px-base md:px-lg max-w-container-max mx-auto h-20"
+      >
+        <a
+          class="text-headline-md font-headline-md font-bold tracking-tighter text-primary"
+          href="#"
+          >CREATIVE.PRO</a
+        >
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-md">
+          <a
+            class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1"
+            href="#home"
+            >Home</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors"
+            href="#about"
+            >About</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors"
+            href="#portfolio"
+            >Portfolio</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors"
+            href="#contact"
+            >Contact</a
+          >
+        </nav>
+        <div class="flex items-center gap-sm">
+          <button
+            class="hidden md:block bg-primary text-on-primary px-md py-base rounded-xl font-label-caps text-label-caps btn-primary-shadow hover:opacity-80 transition-opacity"
+          >
+            Hire Me
+          </button>
+          <button class="md:hidden text-on-surface">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <!-- Hero Section -->
+      <section
+        class="relative overflow-hidden w-full py-xl md:py-[120px] bg-gradient-to-br from-[#A6D0FF] to-[#5999FF]"
+        id="home"
+      >
+        <div
+          class="max-w-container-max mx-auto px-base md:px-lg relative z-10 flex flex-col items-center text-center"
+        >
+          <h1
+            class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-primary max-w-3xl mb-md"
+          >
+            Design that moves the needle.
+          </h1>
+          <p
+            class="font-body-lg text-body-lg text-on-primary/90 max-w-xl mb-lg"
+          >
+            Creative Professional specializing in high-impact digital
+            experiences that blend aesthetic excellence with functional
+            precision.
+          </p>
+          <a
+            class="bg-surface-container-lowest text-primary px-lg py-md rounded-xl font-headline-md text-headline-md shadow-lg hover:translate-y-[-2px] transition-transform"
+            href="#portfolio"
+          >
+            View Portfolio
+          </a>
+        </div>
+        <!-- Abstract background element -->
+        <div
+          class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none"
+        >
+          <div
+            class="w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"
+          ></div>
+        </div>
+      </section>
+      <!-- About / Stats Section -->
+      <section class="w-full py-xl bg-surface" id="about">
+        <div class="max-w-container-max mx-auto px-base md:px-lg">
+          <div class="flex flex-col md:flex-row gap-lg">
+            <!-- Stats (30%) -->
+            <div class="w-full md:w-[30%] space-y-md">
+              <div
+                class="p-lg bg-surface-container-lowest border border-outline-variant/30 rounded-xl card-shadow"
+              >
+                <div class="space-y-md">
+                  <div class="flex flex-col">
+                    <span class="font-headline-xl text-primary">10+</span>
+                    <span
+                      class="font-label-caps text-label-caps text-secondary uppercase"
+                      >Years Experience</span
+                    >
+                  </div>
+                  <div class="h-px bg-outline-variant/20 w-full"></div>
+                  <div class="flex flex-col">
+                    <span class="font-headline-xl text-primary">50+</span>
+                    <span
+                      class="font-label-caps text-label-caps text-secondary uppercase"
+                      >Projects Delivered</span
+                    >
+                  </div>
+                  <div class="flex flex-wrap gap-xs mt-md">
+                    <span
+                      class="px-sm py-xs bg-secondary-container text-on-secondary-container rounded-full font-label-caps text-label-caps"
+                      >SUCCESS</span
+                    >
+                    <span
+                      class="px-sm py-xs bg-tertiary-fixed text-on-tertiary-fixed rounded-full font-label-caps text-label-caps"
+                      >PRIMARY</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Narrative (70%) -->
+            <div class="w-full md:w-[70%]">
+              <span
+                class="font-label-caps text-label-caps text-primary tracking-widest uppercase mb-base block"
+                >About Me</span
+              >
+              <h2
+                class="font-headline-lg text-headline-lg text-on-surface mb-md"
+              >
+                Bridging the gap between brand vision and user reality.
+              </h2>
+              <div
+                class="space-y-md text-on-surface-variant font-body-lg text-body-lg"
+              >
+                <p>
+                  I am a designer driven by architectural clarity and cognitive
+                  psychology. My approach eliminates visual noise to ensure that
+                  every pixel serves a purpose, creating digital ecosystems that
+                  are as intuitive as they are elegant.
+                </p>
+                <p>
+                  Throughout my career, I've partnered with forward-thinking
+                  brands to transform complex problems into seamless human
+                  experiences. I believe that professional reliability and
+                  creative focus are the twin pillars of successful design
+                  delivery.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Portfolio Grid -->
+      <section class="w-full py-xl bg-surface-container-low" id="portfolio">
+        <div class="max-w-container-max mx-auto px-base md:px-lg">
+          <div class="text-center mb-lg">
+            <span
+              class="font-label-caps text-label-caps text-primary tracking-widest uppercase mb-base block"
+              >My Work</span
+            >
+            <h2 class="font-headline-lg text-headline-lg text-on-surface">
+              Curated Digital Experiences
+            </h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+            <!-- Project 1 -->
+            <div
+              class="group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/30 card-shadow card-shadow-hover transition-all duration-300"
+            >
+              <div class="aspect-[4/3] overflow-hidden">
+                <img
+                  alt="Fintech Interface Design"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="A sophisticated minimalist dashboard interface displayed on a sleek modern laptop. The UI features high-contrast blue and white elements with clean typography and generous whitespace. The setting is a bright, professional creative studio with soft natural lighting and a clean aesthetic. The mood is precise, intellectual, and confident."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYbNmEayC75qUg-cCX8lywj1hvKxNbYQjLvjBwDRuhNiNYx5ZnyFHQ-W1Pr_QJ66z7p1KCMtNvlUaDOLLEhQ0B-pYtmmbnzvSWfAP0MBi6MaZG8szfsUkJnl7TtJX9oET8RcBjUXJV4W1q7a6GLnp-_VzJ0Etsdd24gKYyXamHuE4pyFsRcpj1hOGSYJM8xJ0WOCH8Fb4Trfg0IFmiy39CJfrYZFyCn4xe4WmOoTG5z1Dkc-ayOrnODMRg2aNtRRbg1ZPfuuIqlFo4"
+                />
+              </div>
+              <div class="p-md">
+                <span
+                  class="font-label-caps text-label-caps text-primary/70 mb-xs block"
+                  >UI/UX DESIGN</span
+                >
+                <h3
+                  class="font-headline-md text-headline-md text-[#000624] mb-sm"
+                >
+                  Axiom Financial Dashboard
+                </h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Streamlining complex financial data into actionable insights
+                  for enterprise users.
+                </p>
+              </div>
+            </div>
+            <!-- Project 2 -->
+            <div
+              class="group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/30 card-shadow card-shadow-hover transition-all duration-300"
+            >
+              <div class="aspect-[4/3] overflow-hidden">
+                <img
+                  alt="Branding System"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="A professional collaborative workspace setting showing a team of diverse creatives discussing a project. The background is a high-key minimalist office with glass walls and blue-grey accents. The focus is on a central digital screen showing an elegant branding concept. The lighting is soft and ambient, emphasizing a reliable and creative atmosphere."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8hUu0-z4Au7NmZ3c71XCOj6W20WkLbzxsvGcxdOVuqeQ8e9EUm88acafbPgkxDGtCoymbsqoYpEWiCbFCf1Qp6ZQrVJd7COMN3WuRF8VV5KpOsCmCQ1yY58-MFcCEhss3fx2Ywx9Nw8jMWYc5599EyntIh6UX74h8PBJkxM8CsX8xyzXWttfuxI_ZvN2jeRIMCCHLomxJUrVdZm808E6ENeLAhG9gyWDc8i5dQxic6ZftpkyXCeVfiwtU7QzCCVbq25VMl95BCY6P"
+                />
+              </div>
+              <div class="p-md">
+                <span
+                  class="font-label-caps text-label-caps text-primary/70 mb-xs block"
+                  >BRANDING</span
+                >
+                <h3
+                  class="font-headline-md text-headline-md text-[#000624] mb-sm"
+                >
+                  Nexus Identity System
+                </h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant">
+                  A flexible visual identity built for a high-growth technology
+                  consultancy.
+                </p>
+              </div>
+            </div>
+            <!-- Project 3 -->
+            <div
+              class="group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/30 card-shadow card-shadow-hover transition-all duration-300"
+            >
+              <div class="aspect-[4/3] overflow-hidden">
+                <img
+                  alt="E-commerce Platform"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="A macro shot of a mobile device displaying a vibrant, high-contrast e-commerce application. The app interface uses a clean 12-column grid and primary blue CTA buttons. The environment is minimalist and high-end, with low-contrast outlines and subtle shadows creating a sense of depth. The color palette is restricted to blues, neutrals, and crisp whites."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOSOFH8ivJBdZhbTMH6W_VON7PgXkBg1zq1SNR7AT_ouJYjNMEs16dCr61T6Mqs9eRsltDZ_3qRDbMd2LJw2VcIS-QQT_rDfpwPIjx7G9T-gT87R4lTxK-hBTk1P61LLkCnDPtYujGTcmydDyHpYKgGz6YG13n0PB6oNKsJrS0f-qFDmlxh6etd6oLZtvxOT8jH_cfQ95z-8mL61uIDpgmORSF5CKmFti4uV0CsAsJ0Qiz9aixRl0f1jT-4M0VTJlKYoaK625j2FYD"
+                />
+              </div>
+              <div class="p-md">
+                <span
+                  class="font-label-caps text-label-caps text-primary/70 mb-xs block"
+                  >MOBILE APP</span
+                >
+                <h3
+                  class="font-headline-md text-headline-md text-[#000624] mb-sm"
+                >
+                  Elevate Shop App
+                </h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Redefining the luxury mobile shopping experience through
+                  tactile interaction design.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Contact Section -->
+      <section class="w-full py-xl bg-surface" id="contact">
+        <div class="max-w-[800px] mx-auto px-base md:px-lg">
+          <div class="text-center mb-lg">
+            <h2
+              class="font-headline-lg text-headline-lg text-on-surface mb-base"
+            >
+              Let's build something impactful.
+            </h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant">
+              Available for select projects and professional collaborations.
+            </p>
+          </div>
+          <form
+            class="space-y-md bg-surface-container-lowest p-lg rounded-xl card-shadow border border-outline-variant/20"
+          >
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+              <div class="space-y-xs">
+                <label
+                  class="font-label-caps text-label-caps text-on-surface-variant"
+                  >Name</label
+                >
+                <input
+                  class="w-full rounded-lg border-outline-variant/50 focus:border-primary focus:ring-1 focus:ring-primary h-12 transition-all"
+                  placeholder="Your Name"
+                  type="text"
+                />
+              </div>
+              <div class="space-y-xs">
+                <label
+                  class="font-label-caps text-label-caps text-on-surface-variant"
+                  >Email</label
+                >
+                <input
+                  class="w-full rounded-lg border-outline-variant/50 focus:border-primary focus:ring-1 focus:ring-primary h-12 transition-all"
+                  placeholder="your@email.com"
+                  type="email"
+                />
+              </div>
+            </div>
+            <div class="space-y-xs">
+              <label
+                class="font-label-caps text-label-caps text-on-surface-variant"
+                >Subject</label
+              >
+              <select
+                class="w-full rounded-lg border-outline-variant/50 focus:border-primary focus:ring-1 focus:ring-primary h-12 transition-all"
+              >
+                <option>General Inquiry</option>
+                <option>Project Proposal</option>
+                <option>Hire Me</option>
+              </select>
+            </div>
+            <div class="space-y-xs">
+              <label
+                class="font-label-caps text-label-caps text-on-surface-variant"
+                >Message</label
+              >
+              <textarea
+                class="w-full rounded-lg border-outline-variant/50 focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+                placeholder="Tell me about your project goals..."
+                rows="5"
+              ></textarea>
+            </div>
+            <button
+              class="w-full bg-primary text-on-primary font-headline-md text-headline-md py-md rounded-xl btn-primary-shadow hover:opacity-90 transition-all"
+              type="submit"
+            >
+              Send Message
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-surface-container-lowest border-t border-outline-variant/20"
+    >
+      <div
+        class="flex flex-col md:flex-row justify-between items-center w-full px-base md:px-lg py-xl max-w-container-max mx-auto gap-md"
+      >
+        <div class="flex flex-col items-center md:items-start gap-xs">
+          <span
+            class="font-headline-md text-headline-md font-bold text-on-surface"
+            >CREATIVE.PRO</span
+          >
+          <p class="font-body-sm text-body-sm text-[#20303C]">
+            © 2024 Creative Professional Portfolio. All rights reserved.
+          </p>
+        </div>
+        <div class="flex gap-md items-center">
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+            href="#"
+            >LinkedIn</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+            href="#"
+            >Dribbble</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+            href="#"
+            >Twitter</a
+          >
+        </div>
+        <div class="flex gap-md">
+          <a
+            class="font-label-caps text-label-caps text-[#20303C] hover:text-primary transition-colors"
+            href="#"
+            >Privacy Policy</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-[#20303C] hover:text-primary transition-colors"
+            href="#"
+            >Terms of Service</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
